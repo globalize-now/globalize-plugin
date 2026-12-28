@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "globalize-now",
   "version": "1.0.0",
-  "description": "Localize your app from your editor: manage projects and target languages, translate locale files, keep glossaries and style guides consistent, and sync translations to your GitHub repo.",
+  "description": "Localize your app from your editor: set up a Workflow that translates your GitHub repo's locale files and delivers them as a pull request, start and follow runs, manage target languages, and keep glossaries and style guides consistent.",
   "author": {
     "name": "globalize.now SIA",
     "email": "support@globalize.now"
